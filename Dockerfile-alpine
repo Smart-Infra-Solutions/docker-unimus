@@ -20,7 +20,7 @@ RUN curl -L -o /opt/unimus.jar $DOWNLOAD_URL && \
     fi
 
 # Stage 2: Final runtime image
-FROM azul/zulu-openjdk-alpine:25-latest@sha256:d6381cdbcf5d6b5ba57be715263c82fd1ef7bf46705c58de17c023e3fe5133a3
+FROM azul/zulu-openjdk-alpine:25-latest@sha256:c7719687360db3d0b5867a75c66a969cdf65ff5cec6c6b04de2ef07576e209b1
 
 # Link the image to its source repository (GitHub Container Registry)
 LABEL org.opencontainers.image.source=https://github.com/Smart-Infra-Solutions/docker-unimus
