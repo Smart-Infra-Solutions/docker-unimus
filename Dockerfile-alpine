@@ -5,7 +5,7 @@ FROM alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0
 ENV DOWNLOAD_URL=https://download.unimus.net/unimus/-%20Latest/Unimus.jar
 
 # Optional: Set expected SHA256 checksum for JAR verification
-ARG JAR_SHA256="8fca394b0fc60e99dddc754e8d267917073a4bca4b6ac48d05dbcc0185638591"
+ARG JAR_SHA256="02a9ceb77f93295665bcc597e4a93cb808be53cdd6533184c7a051760d2fc6c2"
 
 # Install download tools
 RUN apk add --no-cache curl
