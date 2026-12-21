@@ -1,5 +1,5 @@
 # Stage 1: Download and verify
-FROM alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS downloader
+FROM alpine:latest@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS downloader
 
 # Set Unimus latest download url
 ENV DOWNLOAD_URL=https://download.unimus.net/unimus/-%20Latest/Unimus.jar
@@ -20,7 +20,7 @@ RUN curl -L -o /opt/unimus.jar $DOWNLOAD_URL && \
     fi
 
 # Stage 2: Final runtime image
-FROM azul/zulu-openjdk-alpine:25-latest@sha256:3a13d53d0dec4f79873a2a4abf534361cc7b2755031f323a9efab6feff34ea45
+FROM azul/zulu-openjdk-alpine:25-latest@sha256:8494a085cc2dcf0c58a95d04c2c469b6977ca78c943f5b184627fb516b3767fe
 
 # Link the image to its source repository (GitHub Container Registry)
 LABEL org.opencontainers.image.source=https://github.com/Smart-Infra-Solutions/docker-unimus
