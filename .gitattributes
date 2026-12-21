@@ -1,0 +1,2 @@
+# Force LF line endings: start.sh runs in a Linux container and breaks with CRLF.
+* text=auto eol=lf
